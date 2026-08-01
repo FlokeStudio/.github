@@ -134,7 +134,7 @@ FlokeStudio/
 ├── glyph-s      — search engine core
 ├── glyph-sO     — Obsidian search plugin
 ├── glyph-miO    — Obsidian metadata plugin
-└── Floke        — studio landing
+└── floke       — studio landing
 
 krwg/
 ├── glyph-mi     — metadata intelligence core
